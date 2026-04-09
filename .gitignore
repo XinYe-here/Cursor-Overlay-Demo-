@@ -1,0 +1,6 @@
+adaptive-startup.log
+debug-*.txt
+launch-*.txt
+verify-*.txt
+verify-*.png
+assets/charm.png
